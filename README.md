@@ -39,8 +39,11 @@ http://localhost:5173 접속해서 React 기본 화면이 뜨면 정상.
 
 1. GitHub에서 **본인 계정 또는 본인 organization으로 private 레포 생성**
 2. 이 폴더를 그 레포에 push (git history는 본인의 첫 commit부터 시작)
-3. 레포 **Settings → Collaborators**에서 **`coworkcity`** 초대
-4. 초대 완료 후 작업 시작/완료 알림: **coworkcity@coworkcity.co.kr**
+3. 작업용 브랜치 `feature` 를 생성하고 **모든 작업은 `feature` 브랜치에서** 진행 (제출 브랜치)
+4. 레포 **Settings → Collaborators**에서 **`coworkcity`** 초대
+5. 작업 완료 시 `feature` 브랜치를 push, 메일로 알림: **coworkcity@coworkcity.co.kr**
+
+> 자세한 셋업/제출 절차는 노션 페이지를 참고해주세요.
 
 ## 이슈 / 문의
 
