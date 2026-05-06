@@ -1,73 +1,48 @@
-# React + TypeScript + Vite
+# Cowork City — 프론트엔드 채용 과제
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 무엇이 들어있나
 
-Currently, two official plugins are available:
+- **Vite 8 + React 19 + TypeScript 6 + pnpm** 기본 세팅
+- **ESLint** + **Prettier** 설정
+- API 호출용 `.env.example`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 시작하기
 
-## React Compiler
+```bash
+# 1. 압축 해제 후 폴더로 이동
+cd coworkcity-assignment
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# 2. 환경변수 파일 생성
+cp .env.example .env
 
-## Expanding the ESLint configuration
+# 3. 의존성 설치
+pnpm install
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# 4. 개발 서버 실행
+pnpm dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+http://localhost:5173 접속해서 React 기본 화면이 뜨면 정상.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 과제 진행 안내
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+이 레포는 **시작 템플릿**입니다.
+**자세한 요구사항, 화면 명세, API 명세는 별도로 전달드린 노션 페이지를 참고**해주세요.
+
+## 사용 가능한 도구
+
+- 라우팅 / 상태관리 / 폼 / 데이터 패칭 / 스타일링 라이브러리는 모두 자유롭게 선택
+- TypeScript 사용은 필수
+- API 코드는 별도 레포로 분리되어 있어 수정해도 효과가 없습니다
+
+## 제출 방법
+
+1. GitHub에서 **본인 계정 또는 본인 organization으로 private 레포 생성**
+2. 이 폴더를 그 레포에 push (git history는 본인의 첫 commit부터 시작)
+3. 레포 **Settings → Collaborators**에서 **`coworkcity`** 초대
+4. 초대 완료 후 작업 시작/완료 알림: **coworkcity@coworkcity.co.kr**
+
+## 이슈 / 문의
+
+과제 명세 오류, API 동작 이상 등 진행에 영향을 주는 이슈가 있다면
+**coworkcity@coworkcity.co.kr** 으로 알려주세요.
